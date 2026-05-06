@@ -1,0 +1,13 @@
+/.bundle
+/log/*
+/tmp/*
+/storage/*
+!/log/.keep
+!/tmp/.keep
+!/storage/.keep
+/db/*.sqlite3
+/db/*.sqlite3-*
+/public/assets
+.env
+/config/master.key
+/config/credentials/*.key
